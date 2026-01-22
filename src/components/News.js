@@ -1,3 +1,4 @@
+
 import React, { useEffect,useState } from 'react';
 import NewsItem from './NewsItem';
 import Spinner from './Spinner';
@@ -91,21 +92,10 @@ useEffect(() =>{
       </InfiniteScroll>
         {/* <div className='container d-flex justify-content-between'>
           <button
-            disabled={page <= 1}
-            type='button'
-            className='btn btn-dark'
-            onClick={handlePreviousClick}
-          >
-            &larr; Previous
-          </button>
-          <button
-            disabled={page >= totalPages}
-            type='button'
-            className='btn btn-dark'
-            onClick={handleNextClick}
-          >
-            Next &rarr;
-          </button>
+            disabled={page <= 1} type='button' className='btn btn-dark' 
+            onClick={handlePreviousClick}> &larr; Previous</button>
+          <button disabled={page >= totalPages} type='button' className='btn btn-dark' 
+          onClick={handleNextClick} > Next &rarr;</button>
         </div> */}
     </>
     );
